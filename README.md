@@ -14,3 +14,13 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+<!-- docs:development:af58a786 -->
+## Development
+
+Local development for ProjectGhost2501 should stay reproducible; pin tool versions where possible.
+
+- Reproduce the problem before changing code.
+- Mention any manual verification in the pull request.
+- Keep the diff focused on the reported issue.
+<!-- /docs:development:af58a786 -->
