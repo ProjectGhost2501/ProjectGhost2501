@@ -1,16 +1,15 @@
-## Hi there 👋
+<!-- profile:generated -->
+# Hi, I'm ProjectGhost2501
 
-<!--
-**ProjectGhost2501/ProjectGhost2501** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend developer working mostly in ProjectGhost2501.
 
-Here are some ideas to get you started:
+### Currently working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Building and documenting small projects.
+
+<img src="https://github-profile-trophy.vercel.app/?username=ProjectGhost2501&theme=dracula&no-frame=true&row=1&column=4" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ProjectGhost2501&theme=dracula" />
+
+<img src="https://streak-stats.demolab.com?user=ProjectGhost2501&theme=dracula&hide_border=true" height="150" />
+
